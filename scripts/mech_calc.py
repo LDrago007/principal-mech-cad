@@ -286,7 +286,15 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main() -> int:
     parser = build_parser()
-    args = parser.parse_args()
+    argv = sys.argv[1:]
+    if (
+        argv
+        and argv[0] == "stackup"
+        and "--" not in argv
+        and not any(a in ("-h", "--help") for a in argv)
+    ):
+        argv = [argv[0], "--", *argv[1:]]
+    args = parser.parse_args(argv)
     try:
         result = args.func(args)
         print(json.dumps(result, indent=2))

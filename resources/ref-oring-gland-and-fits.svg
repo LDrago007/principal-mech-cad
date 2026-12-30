@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 365" width="840" height="365" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="840" height="365" fill="#ffffff"/>
+  <defs>
+    <pattern id="gHatchA" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#334155" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="gHatchB" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#1d4ed8" stroke-width="1.1"/>
+    </pattern>
+  </defs>
+
+  <text x="420" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#111827">ISO 286 Hole-Basis Fit Zones  &amp;  ISO 3601-2:2025 Static Radial O-Ring Gland</text>
+
+  <!-- LEFT PANEL: ISO 286 HOLE-BASIS FIT ZONES (Zero Line Schematic) -->
+  <rect x="20" y="42" width="388" height="302" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="214" y="63" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">ISO 286 Hole-Basis Fits (e.g. Ø18–30 mm, µm)</text>
+  <text x="214" y="78" text-anchor="middle" font-size="10" fill="#475569">Scale: 1 µm ≈ 3 px around Nominal Zero Line (0)</text>
+
+  <!-- Zero line at y=225 (+35 -> 120, 0 -> 225, -20 -> 285) -->
+  <line x1="42" y1="225" x2="392" y2="225" stroke="#111827" stroke-width="1.5" stroke-dasharray="6 3"/>
+  <text x="40" y="229" text-anchor="end" font-size="9.5" font-weight="700" fill="#0f172a">0</text>
+  <text x="40" y="162" text-anchor="end" font-size="9" fill="#475569">+21</text>
+  <text x="40" y="124" text-anchor="end" font-size="9" fill="#475569">+35</text>
+  <text x="40" y="289" text-anchor="end" font-size="9" fill="#475569">-20</text>
+
+  <!-- H7 Hole Band (+21 / 0 -> y=162..225) -->
+  <rect x="58" y="162" width="52" height="63" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="84" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">H7</text>
+  <text x="84" y="155" text-anchor="middle" font-size="9" fill="#1e3a8a">+21 / 0</text>
+  <!-- Extend faint H7 band across for visual comparison -->
+  <rect x="110" y="162" width="268" height="63" fill="#eff6ff" opacity="0.65"/>
+  <line x1="110" y1="162" x2="378" y2="162" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- g6 (-7 / -20 -> y=246..285) -->
+  <rect x="128" y="246" width="46" height="39" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+  <text x="151" y="270" text-anchor="middle" font-size="11" font-weight="700" fill="#14532d">g6</text>
+  <text x="151" y="298" text-anchor="middle" font-size="8.6" fill="#14532d">-7 / -20</text>
+  <text x="151" y="311" text-anchor="middle" font-size="8.5" fill="#475569">Sliding</text>
+
+  <!-- h6 (0 / -13 -> y=225..264) -->
+  <rect x="192" y="225" width="46" height="39" fill="#d1fae5" stroke="#047857" stroke-width="1.8"/>
+  <text x="215" y="249" text-anchor="middle" font-size="11" font-weight="700" fill="#064e3b">h6</text>
+  <text x="215" y="277" text-anchor="middle" font-size="8.6" fill="#064e3b">0 / -13</text>
+  <text x="215" y="311" text-anchor="middle" font-size="8.5" fill="#475569">Loc. Clear</text>
+
+  <!-- k6 (+15 / +2 -> y=180..219) -->
+  <rect x="256" y="180" width="46" height="39" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+  <text x="279" y="204" text-anchor="middle" font-size="11" font-weight="700" fill="#78350f">k6</text>
+  <text x="279" y="173" text-anchor="middle" font-size="8.6" fill="#78350f">+15 / +2</text>
+  <text x="279" y="311" text-anchor="middle" font-size="8.5" fill="#475569">Transition</text>
+
+  <!-- p6 (+35 / +22 -> y=120..159) -->
+  <rect x="320" y="120" width="46" height="39" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="343" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#7f1d1d">p6</text>
+  <text x="343" y="113" text-anchor="middle" font-size="8.6" fill="#7f1d1d">+35 / +22</text>
+  <text x="343" y="311" text-anchor="middle" font-size="8.5" fill="#475569">Press Fit</text>
+
+  <text x="214" y="332" text-anchor="middle" font-size="9.6" fill="#334155">Add Ⓔ on ISO drawings for guaranteed envelope (Rule #1 default on ASME).</text>
+
+  <!-- RIGHT PANEL: STATIC RADIAL O-RING GLAND CROSS-SECTION -->
+  <rect x="432" y="42" width="388" height="302" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="626" y="63" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">Static Radial O-Ring Gland (ISO 3601-2 / AS568)</text>
+  <text x="626" y="78" text-anchor="middle" font-size="10" fill="#475569">15–30% Squeeze  |  ≤ 85% Groove Fill  |  15–20° Lead-in Chamfer</text>
+
+  <!-- Upper Bore Housing (hatched -45) with inner bore lead-in chamfer on RIGHT -->
+  <polygon points="468,108 784,108 784,118 748,132 468,132" fill="url(#gHatchB)" stroke="#111827" stroke-width="2"/>
+  <text x="580" y="102" text-anchor="middle" font-size="9.6" font-weight="600" fill="#1d4ed8">Bore Housing (Ra 0.4–0.8 µm seal face)</text>
+
+  <!-- Extrusion gap (thin clear line y=132..138) -->
+  <!-- Lower Piston / Gland Body (hatched +45) with groove from x=558..678, depth y=138..208 -->
+  <polygon points="468,138 558,138 558,204 562,208 674,208 678,204 678,138 784,138 784,250 468,250" fill="url(#gHatchA)" stroke="#111827" stroke-width="2"/>
+
+  <!-- Compressed O-ring oval inside groove (fills ~75-80%, touches top y=132 & bottom y=208!) -->
+  <ellipse cx="618" cy="170" rx="46" ry="38" fill="#1f2937" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Highlight inside elastomer -->
+  <ellipse cx="604" cy="156" rx="14" ry="8" fill="#64748b" opacity="0.45"/>
+
+  <!-- Pressure arrow from LEFT -->
+  <line x1="480" y1="135" x2="536" y2="135" stroke="#dc2626" stroke-width="1.6"/>
+  <polygon points="536,135 527,131 527,139" fill="#dc2626"/>
+  <text x="506" y="128" text-anchor="middle" font-size="8.8" font-weight="700" fill="#dc2626">P (pressure)</text>
+
+  <!-- Dimension: Groove Depth G (132 to 208) -->
+  <line x1="538" y1="132" x2="538" y2="208" stroke="#dc2626" stroke-width="1.2"/>
+  <line x1="532" y1="132" x2="554" y2="132" stroke="#dc2626" stroke-width="1"/>
+  <line x1="532" y1="208" x2="554" y2="208" stroke="#dc2626" stroke-width="1"/>
+  <text x="530" y="174" text-anchor="end" font-size="9.5" font-weight="700" fill="#dc2626">Depth</text>
+  <text x="530" y="186" text-anchor="end" font-size="8.5" fill="#dc2626">70–85% CS</text>
+
+  <!-- Dimension: Groove Width W (558 to 678) -->
+  <line x1="558" y1="226" x2="678" y2="226" stroke="#2563eb" stroke-width="1.2"/>
+  <line x1="558" y1="210" x2="558" y2="232" stroke="#2563eb" stroke-width="1"/>
+  <line x1="678" y1="210" x2="678" y2="232" stroke="#2563eb" stroke-width="1"/>
+  <text x="618" y="241" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563eb">Width ≈ 1.25–1.5 × CS</text>
+
+  <!-- Callouts -->
+  <line x1="678" y1="206" x2="718" y2="262" stroke="#475569" stroke-width="1"/>
+  <text x="720" y="272" font-size="9" fill="#0f172a">Corner R = 0.1–0.2 mm</text>
+  <line x1="766" y1="125" x2="778" y2="152" stroke="#475569" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="780" y="160" text-anchor="end" font-size="8.6" font-weight="600" fill="#0f172a">15–20° lead-in</text>
+  <text x="452" y="272" font-size="9" fill="#0f172a">Extrusion gap: add PTFE backup</text>
+  <text x="452" y="285" font-size="9" fill="#475569">ring at high pressure!</text>
+  <text x="452" y="303" font-size="9" fill="#0f172a">Lead-in chamfer prevents O-ring pinch/cut.</text>
+  <text x="626" y="332" text-anchor="middle" font-size="9.4" fill="#334155">Example AS568-0xx (CS 1.78): Depth 1.27–1.32, Width 2.36 mm.</text>
+</svg>

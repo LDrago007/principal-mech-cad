@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 385" width="840" height="385" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="840" height="385" fill="#ffffff"/>
+  <defs>
+    <pattern id="hatch45" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#334155" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="hatchNeg45" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#1d4ed8" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+
+  <text x="420" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#111827">Standard Line Weights (ISO 128-2:2020 / ASME Y14.2) &amp; Section Hatching (ISO 128-3:2022)</text>
+
+  <!-- TOP CARD: LINE TYPES & WEIGHTS -->
+  <rect x="20" y="42" width="800" height="162" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="36" y="62" font-size="12" font-weight="700" fill="#0f172a">Standard Line Types &amp; Weights (ISO Group 0.5 [A4/A3] / 0.7 [A1/A0]  |  ASME Y14.2: Thick 0.6 / Thin 0.3 mm)</text>
+
+  <!-- Row 1: Visible -->
+  <line x1="36" y1="84" x2="290" y2="84" stroke="#111827" stroke-width="3.2"/>
+  <text x="310" y="88" font-size="10.8" fill="#0f172a" font-weight="600">Continuous Thick (0.50 / 0.70 / 0.60 mm)</text>
+  <text x="580" y="88" font-size="10.5" fill="#475569">Visible outlines, crest of external thread</text>
+
+  <!-- Row 2: Dim / Hatch / Ext -->
+  <line x1="36" y1="106" x2="290" y2="106" stroke="#111827" stroke-width="1.3"/>
+  <text x="310" y="110" font-size="10.8" fill="#0f172a" font-weight="600">Continuous Thin (0.25 / 0.35 / 0.30 mm)</text>
+  <text x="580" y="110" font-size="10.5" fill="#475569">Dimension, extension, leader, hatching, root line</text>
+
+  <!-- Row 3: Hidden -->
+  <line x1="36" y1="128" x2="290" y2="128" stroke="#111827" stroke-width="1.3" stroke-dasharray="7 4"/>
+  <text x="310" y="132" font-size="10.8" fill="#0f172a" font-weight="600">Dashed Thin (Hidden Contour)</text>
+  <text x="580" y="132" font-size="10.5" fill="#475569">Hidden edges &amp; invisible internal features</text>
+
+  <!-- Row 4: Centerline -->
+  <line x1="36" y1="150" x2="290" y2="150" stroke="#475569" stroke-width="1.2" stroke-dasharray="16 4 2 4"/>
+  <text x="310" y="154" font-size="10.8" fill="#0f172a" font-weight="600">Long-Dash Dotted Thin (Center / Axis)</text>
+  <text x="580" y="154" font-size="10.5" fill="#475569">Axes of symmetry, bolt circles, hole centers</text>
+
+  <!-- Row 5: Cutting plane -->
+  <line x1="36" y1="172" x2="72" y2="172" stroke="#dc2626" stroke-width="3.2"/>
+  <line x1="72" y1="172" x2="254" y2="172" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="14 4 2 4"/>
+  <line x1="254" y1="172" x2="290" y2="172" stroke="#dc2626" stroke-width="3.2"/>
+  <text x="310" y="176" font-size="10.8" fill="#dc2626" font-weight="600">Chain with Thick Ends (Cutting Plane)</text>
+  <text x="580" y="176" font-size="10.5" fill="#475569">Section plane A–A with arrows pointing to viewer</text>
+
+  <!-- Row 6: Phantom -->
+  <line x1="36" y1="192" x2="290" y2="192" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="14 3 2 3 2 3"/>
+  <text x="310" y="196" font-size="10.8" fill="#2563eb" font-weight="600">Long-Dash Double-Dot Thin (Phantom)</text>
+  <text x="580" y="196" font-size="10.5" fill="#475569">Alternate motion positions, adjacent mating parts</text>
+
+  <!-- BOTTOM CARD: ISO 128-3 SECTION HATCHING RULES -->
+  <!-- Left mini-card: Rib UNHATCHED -->
+  <rect x="20" y="218" width="388" height="150" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="214" y="237" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0f172a">Longitudinal Rib / Web = UNHATCHED (NOT a Cutout!)</text>
+  <!-- Hatched L-bracket body -->
+  <polygon points="84,254 114,254 114,318 286,318 286,338 84,338" fill="url(#hatch45)" stroke="#111827" stroke-width="2"/>
+  <!-- Unhatched triangular gusset rib -->
+  <polygon points="114,264 244,318 114,318" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <!-- Callout -->
+  <line x1="168" y1="296" x2="250" y2="266" stroke="#dc2626" stroke-width="1.3"/>
+  <text x="254" y="264" font-size="10.2" font-weight="700" fill="#dc2626">Rib / Gusset</text>
+  <text x="254" y="277" font-size="9.6" fill="#dc2626">Left WHITE</text>
+  <text x="254" y="289" font-size="9.6" fill="#475569">(cut lengthwise)</text>
+  <text x="214" y="357" text-anchor="middle" font-size="9.8" fill="#334155">Solid walls hatched 45°. Rib unhatched prevents false "thick mass" look.</text>
+
+  <!-- Right mini-card: Assembly shaft/key/bolt/gasket -->
+  <rect x="432" y="218" width="388" height="150" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="626" y="237" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0f172a">Assembly Section: Alternate Angles &amp; Solid Parts</text>
+  <!-- Outer housing (hatched 45) -->
+  <rect x="478" y="254" width="124" height="22" fill="url(#hatch45)" stroke="#111827" stroke-width="1.8"/>
+  <rect x="478" y="314" width="124" height="22" fill="url(#hatch45)" stroke="#111827" stroke-width="1.8"/>
+  <!-- Thin gasket (solid black fill) -->
+  <rect x="602" y="254" width="6" height="82" fill="#111827"/>
+  <!-- Adjacent cover/hub (hatched -45) -->
+  <rect x="608" y="254" width="90" height="22" fill="url(#hatchNeg45)" stroke="#111827" stroke-width="1.8"/>
+  <rect x="608" y="314" width="90" height="22" fill="url(#hatchNeg45)" stroke="#111827" stroke-width="1.8"/>
+  <!-- Unhatched SHAFT running horizontally -->
+  <rect x="456" y="276" width="266" height="38" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <line x1="446" y1="295" x2="732" y2="295" stroke="#64748b" stroke-width="0.9" stroke-dasharray="10 3 2 3"/>
+  <!-- Unhatched KEY sitting on top of shaft -->
+  <rect x="524" y="270" width="52" height="10" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
+  <text x="550" y="266" text-anchor="middle" font-size="8.6" font-weight="700" fill="#0f172a">KEY</text>
+  <!-- Labels -->
+  <text x="588" y="299" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">SHAFT (unhatched)</text>
+  <line x1="605" y1="254" x2="605" y2="246" stroke="#111827" stroke-width="1"/>
+  <text x="708" y="264" font-size="9.5" fill="#1d4ed8" font-weight="600">Adj. part: -45°</text>
+  <text x="708" y="278" font-size="9.2" fill="#111827">Thin gasket:</text>
+  <text x="708" y="289" font-size="9.2" fill="#111827">solid black fill</text>
+  <text x="708" y="308" font-size="9.2" fill="#dc2626">Bolts, pins, keys:</text>
+  <text x="708" y="319" font-size="9.2" fill="#dc2626">NEVER hatched</text>
+  <text x="708" y="330" font-size="9.2" fill="#dc2626">longitudinally</text>
+  <text x="626" y="357" text-anchor="middle" font-size="9.8" fill="#334155">Adjacent parts alternate hatch angle/spacing (ISO 128-3:2022).</text>
+</svg>

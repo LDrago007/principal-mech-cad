@@ -1,6 +1,7 @@
 # Principal Mechanical & CAD Engineer (`principal-mech-cad`)
 
 [![CI](https://github.com/LDrago007/principal-mech-cad/actions/workflows/ci.yml/badge.svg)](https://github.com/LDrago007/principal-mech-cad/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/LDrago007/principal-mech-cad)](https://github.com/LDrago007/principal-mech-cad/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python stdlib](https://img.shields.io/badge/Python-3.10%2B%20stdlib-3776AB.svg)](scripts/mech_calc.py)
 
